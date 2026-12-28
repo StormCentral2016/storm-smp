@@ -1,0 +1,13 @@
+# Ignore server and tunnel binaries (downloaded fresh each run)
+*.jar
+playit
+cache/
+libraries/
+versions/
+bundler/
+
+# Ignore temporary logs and crash reports
+logs/
+crash-reports/
+*.log
+console
